@@ -1,0 +1,95 @@
+{
+  "stable_artifacts": true,
+  "input_sha256": {
+    "index.html": "a64d80273b45640295a1a3268fe2b939d2de73927f3d90fc4e3460c88314fa9b",
+    "en/index.html": "035ff6f35bfcd49f2684eff5cc8bfc6f91c872a638654556374b776d482f3caf",
+    "_headers": "1e8b346fc4f19edcf4a6bef4a5606e3e3eaac819fa7a7ac0d150528b7eb74879"
+  },
+  "method": "Genuine Chromium HTTP integration against packaged Cloudflare Pages rules and files on a private isolated loopback port. Baseline and revision sampled with the same server, cold browser contexts and native ResourceTiming; no commercial-network speed claim. 200% reflow uses 720 CSS pixels in a 1440-device-pixel desktop viewport.",
+  "viewports": 18,
+  "axe_home_scans": 4,
+  "axe_violations": 0,
+  "max_initial_overflow_px": 0,
+  "max_after_scroll_overflow_px": 0,
+  "max_cls": 0.0029673782578875174,
+  "below_fold_media_initial_requests": 0,
+  "app_js_errors": 0,
+  "failed_asset_responses": 0,
+  "cold_comparison": {
+    "390": {
+      "before": {
+        "median_payload_bytes": 146357.0,
+        "median_transfer_bytes_including_header_estimate": 148457.0,
+        "median_lcp_ms": 72.0
+      },
+      "after": {
+        "median_payload_bytes": 160184.5,
+        "median_transfer_bytes_including_header_estimate": 162884.5,
+        "median_lcp_ms": 76.0
+      }
+    },
+    "1440": {
+      "before": {
+        "median_payload_bytes": 146357.0,
+        "median_transfer_bytes_including_header_estimate": 148457.0,
+        "median_lcp_ms": 114.0
+      },
+      "after": {
+        "median_payload_bytes": 160184.5,
+        "median_transfer_bytes_including_header_estimate": 162884.5,
+        "median_lcp_ms": 102.0
+      }
+    }
+  },
+  "typography": {
+    "390-before": {
+      "body": 18,
+      "h1": 34,
+      "h2": 28,
+      "h3": 22,
+      "description": 18,
+      "cta": 17
+    },
+    "390-after": {
+      "body": 18.4,
+      "h1": 38,
+      "h2": 30,
+      "h3": 23.2,
+      "description": 19,
+      "cta": 18
+    },
+    "1440-before": {
+      "body": 18,
+      "h1": 48,
+      "h2": 34,
+      "h3": 24,
+      "description": 18,
+      "cta": 17
+    },
+    "1440-after": {
+      "body": 19,
+      "h1": 64.8,
+      "h2": 44.64,
+      "h3": 25.92,
+      "description": 19,
+      "cta": 18
+    }
+  },
+  "interactions": {
+    "1440-id-light": [
+      "theme_persistence",
+      "keyboard_dialog",
+      "expand_gallery",
+      "copy_three_bank_accounts",
+      "language_section_preserved"
+    ],
+    "390-en-dark": [
+      "theme_persistence",
+      "keyboard_dialog",
+      "expand_gallery",
+      "mobile_navigation",
+      "copy_three_bank_accounts",
+      "language_section_preserved"
+    ]
+  }
+}

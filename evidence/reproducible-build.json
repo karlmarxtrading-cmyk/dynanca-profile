@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-04T12:21:12.454858+00:00",
+  "command": "python source/build.py --dist <new-empty-folder>",
+  "output": "6 products; 76 original published scenes",
+  "files": 248,
+  "equal_sha256_every_file": true,
+  "dist_tree_sha256": "24e41f49b06859f6553088a2c8f93b379c9a056fad007af5aba5c170340149e6",
+  "tree_algorithm": "Sorted relative path + NUL + hex SHA-256 + LF, then SHA-256 of concatenation"
+}

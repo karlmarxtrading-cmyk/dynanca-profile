@@ -1,0 +1,120 @@
+{
+  "real_chromium_capture": true,
+  "duplicates": 0,
+  "ocr_flags": [],
+  "captures": [
+    {
+      "id": "FIL-S01",
+      "sha256": "61f58fa0e73e05f9424dde10a7841e8271073d184a811ace11f6377cdf8b722e",
+      "bytes": 124363,
+      "url": "https://filsafat-pemula.laravel.cloud/",
+      "width": 1440,
+      "height": 900,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-S02",
+      "sha256": "fd54297a3fbba944e15ad63fd9e57d0a35fa1d2a1c1bb70e3dcd8c14d85835de",
+      "bytes": 105613,
+      "url": "https://filsafat-pemula.laravel.cloud/premium",
+      "width": 1440,
+      "height": 900,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-S04",
+      "sha256": "3b36338adcddbbd919ae83852b50d6b350187167e38fa1ff91b4d82384b7f087",
+      "bytes": 66457,
+      "url": "https://filsafat-pemula.laravel.cloud/",
+      "width": 680,
+      "height": 700,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-S10",
+      "sha256": "cdd2b2acae36fb023fb6d3cb5ffc45ec78ee09c96f810d19615e496bda3daec3",
+      "bytes": 63675,
+      "url": "https://filsafat-pemula.laravel.cloud/",
+      "width": 678,
+      "height": 700,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-S06",
+      "sha256": "709caf5f32188771990b34f29c2e003571229cd71119793b93f5a730f8ae061d",
+      "bytes": 53315,
+      "url": "https://filsafat-pemula.laravel.cloud/premium",
+      "width": 678,
+      "height": 548,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-S07",
+      "sha256": "fb7f5bcf365ef9390dee1f4cecfc70fbc972dbbf9bf2fc21b53f9617e5041a96",
+      "bytes": 31142,
+      "url": "https://filsafat-pemula.laravel.cloud/register",
+      "width": 560,
+      "height": 633,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-S08",
+      "sha256": "7b9f144a5c07270fbb0674a8fdbc4dfd67b9563bf0d419b8d939e9e2f6f60af2",
+      "bytes": 45703,
+      "url": "https://filsafat-pemula.laravel.cloud/login",
+      "width": 390,
+      "height": 844,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-S09",
+      "sha256": "a477d347d3e38752f81877f01170b5d30986f5d17b3c8833a32a39f7bc63dcf0",
+      "bytes": 66126,
+      "url": "https://filsafat-pemula.laravel.cloud/",
+      "width": 390,
+      "height": 844,
+      "contains_email_address": false,
+      "contains_full_bank_number": false
+    },
+    {
+      "id": "FIL-V01",
+      "sha256": "faac165d477fcbf59615f77b3d2f1b25e18318914b8fb59d96ba29eb720b5368",
+      "bytes": 127345,
+      "url": "https://filsafat-pemula.laravel.cloud/login",
+      "codec": "h264",
+      "duration": 11.111111,
+      "frames": 200,
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "id": "FIL-V02",
+      "sha256": "85eb42b25bf7066d6945c93b005c9f88b47aefacfd43f8af4dcd4d973443abe9",
+      "bytes": 238197,
+      "url": "https://filsafat-pemula.laravel.cloud/",
+      "codec": "h264",
+      "duration": 16.111111,
+      "frames": 290,
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "id": "FIL-V03",
+      "sha256": "62cb9c2f69b18c4df9817fc7155a52c9814e7eafddbbc9d8d5cff9bbb30b4ff2",
+      "bytes": 228158,
+      "url": "https://filsafat-pemula.laravel.cloud/",
+      "codec": "h264",
+      "duration": 13.333333,
+      "frames": 240,
+      "width": 390,
+      "height": 844
+    }
+  ]
+}

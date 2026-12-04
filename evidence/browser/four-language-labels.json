@@ -1,0 +1,62 @@
+[
+  {
+    "file": "index.html",
+    "sha256": "a64d80273b45640295a1a3268fe2b939d2de73927f3d90fc4e3460c88314fa9b",
+    "correct": true,
+    "language_controls": [
+      {
+        "label": "ID",
+        "accessible": "ID — Bahasa Indonesia"
+      },
+      {
+        "label": "EN",
+        "accessible": "EN — English"
+      }
+    ]
+  },
+  {
+    "file": "en/index.html",
+    "sha256": "035ff6f35bfcd49f2684eff5cc8bfc6f91c872a638654556374b776d482f3caf",
+    "correct": true,
+    "language_controls": [
+      {
+        "label": "ID",
+        "accessible": "ID — Bahasa Indonesia"
+      },
+      {
+        "label": "EN",
+        "accessible": "EN — English"
+      }
+    ]
+  },
+  {
+    "file": "404.html",
+    "sha256": "08a303d24e9f54e421a15f70a623bd96cc9bd1a5789836ef99487c67da8f8719",
+    "correct": true,
+    "language_controls": [
+      {
+        "label": "ID",
+        "accessible": "ID — Bahasa Indonesia"
+      },
+      {
+        "label": "EN",
+        "accessible": "EN — English"
+      }
+    ]
+  },
+  {
+    "file": "en/404.html",
+    "sha256": "9960dc569ffb2405746b5841677887ed725e989d3bc193f1de75957033bcb666",
+    "correct": true,
+    "language_controls": [
+      {
+        "label": "ID",
+        "accessible": "ID — Bahasa Indonesia"
+      },
+      {
+        "label": "EN",
+        "accessible": "EN — English"
+      }
+    ]
+  }
+]

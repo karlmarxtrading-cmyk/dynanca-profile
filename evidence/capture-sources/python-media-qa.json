@@ -1,0 +1,99 @@
+[
+  {
+    "id": "PY-S01",
+    "sha256": "45e813578f65860e81cc4697bda4965f5ef0bb1acc44893df01a151d1c413fbf",
+    "host": "dynanca-user.mursofi1.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-S02",
+    "sha256": "f84abd68bb207c1803a8fcc5159d11085876924fcbef6dfffa9184cda35437db",
+    "host": "dynanca-user.mursofi1.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-S03",
+    "sha256": "6fd449068705f6e411a4add5bbdd0a55ffc8daaadcdd8d735e6c4d341133b5d1",
+    "host": "1-indo-general.atlas-curhat.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-S04",
+    "sha256": "f40b6a398917df7fcf7bd778f889289be986c4952e3fc072acb66050eba977db",
+    "host": "1-indo-general.atlas-curhat.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-S05",
+    "sha256": "0baababb28adc3417c7a8fc7ef710ea1c47d72a0afb6bd4edab8102e2e67eb90",
+    "host": "3-indo-simulasi.atlas-curhat.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-S06",
+    "sha256": "8de884ece9e4afe92684e1dd0ab423c4ecc5d71067b562526ccded3cb6e28e06",
+    "host": "1-indo-general.atlas-curhat.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-S07",
+    "sha256": "2073a4a6c46c4b29228e8bf8ac32b7a9ef7f65db7c203c0c2deb6bf5b0b7c8dc",
+    "host": "1-indo-general.atlas-curhat.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-S08",
+    "sha256": "0b62c13ccda3f8dd030cd647a9cd1e32633d27d546e7118553a9611a2b771165",
+    "host": "1-indo-general.atlas-curhat.workers.dev",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "PY-S09",
+    "sha256": "cc9d78f6b94ed92ca3ddda4b44129d5cb944d5982641b49acf8f9f29a326f279",
+    "host": "1-indo-general.atlas-curhat.workers.dev",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "PY-S10",
+    "sha256": "120803d5c2bec4ca7b9d03de63bda1be9de50d44211d66e881f0893e5202e0a2",
+    "host": "5-indo-exam-2.atlas-curhat.workers.dev",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-V01",
+    "sha256": "d951b1660fc2b41eb9b99069e45ce84981c59724e409152d6024c963917751f5",
+    "host": "dynanca-user.mursofi1.workers.dev",
+    "duration": 18.944444,
+    "frames": 341,
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "id": "PY-V02",
+    "sha256": "23ab8c3a145f2fd327d2cb807baa5133f35b9ed7383fd163eb28ee23b0283caa",
+    "host": "3-indo-simulasi.atlas-curhat.workers.dev",
+    "duration": 15.777778,
+    "frames": 284,
+    "width": 1280,
+    "height": 800
+  },
+  {
+    "id": "PY-V03",
+    "sha256": "0abc674232c067b65f2fd271e1e24b480357c1781293494e7c1083bd77dc13bc",
+    "host": "1-indo-general.atlas-curhat.workers.dev",
+    "duration": 18.666667,
+    "frames": 336,
+    "width": 390,
+    "height": 844
+  }
+]

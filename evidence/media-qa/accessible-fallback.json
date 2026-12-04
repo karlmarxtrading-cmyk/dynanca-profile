@@ -1,0 +1,49 @@
+{
+  "build": {
+    "algorithm": "sha256(concat(path + NUL + file_sha256_hex + LF)), sorted relative paths",
+    "dist_tree_sha256": "6eeef4750fa8dd20894a45be0bda26b3bcf41d1caaffdf552806e787df7fd7d2",
+    "files": 248,
+    "revision_files": {
+      "_headers": "1e8b346fc4f19edcf4a6bef4a5606e3e3eaac819fa7a7ac0d150528b7eb74879",
+      "_redirects": "09904d31f0fdc2a45e74f696a1e8f9398c56d472c77909e9cd80b00bd0c43deb",
+      "assets/gallery-82f02b4ba7d3.js": "82f02b4ba7d3b34ab42bfc7b959e1d9f3ac1015602269870747aa02255f26340",
+      "assets/gallery-c3762a2a8955.css": "c3762a2a895587002eb12dc27ab98d3be9f87f354289e63b3ebb79856c1f411d",
+      "en/index.html": "035ff6f35bfcd49f2684eff5cc8bfc6f91c872a638654556374b776d482f3caf",
+      "index.html": "a64d80273b45640295a1a3268fe2b939d2de73927f3d90fc4e3460c88314fa9b"
+    }
+  },
+  "outcomes": [
+    {
+      "language": "id",
+      "javascript": true,
+      "details_opened_with_enter": true,
+      "opened_full_image": "/assets/media/mat-s01-1440-7187e357b8f3.webp",
+      "mode": "dialog and restored focus",
+      "ok": true
+    },
+    {
+      "language": "en",
+      "javascript": true,
+      "details_opened_with_enter": true,
+      "opened_full_image": "/assets/media/mat-s01-1440-7187e357b8f3.webp",
+      "mode": "dialog and restored focus",
+      "ok": true
+    },
+    {
+      "language": "id",
+      "javascript": false,
+      "details_opened_with_enter": true,
+      "opened_full_image": "/assets/media/mat-s01-1440-7187e357b8f3.webp",
+      "mode": "native image navigation",
+      "ok": true
+    },
+    {
+      "language": "en",
+      "javascript": false,
+      "details_opened_with_enter": true,
+      "opened_full_image": "/assets/media/mat-s01-1440-7187e357b8f3.webp",
+      "mode": "native image navigation",
+      "ok": true
+    }
+  ]
+}

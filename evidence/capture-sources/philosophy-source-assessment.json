@@ -1,0 +1,41 @@
+{
+  "product": "BUKAN FILSUF",
+  "public_routes": [
+    {
+      "url": "https://filsafat-pemula.laravel.cloud/",
+      "http": 200
+    },
+    {
+      "url": "https://filsafat-pemula.laravel.cloud/premium",
+      "http": 200
+    },
+    {
+      "url": "https://filsafat-pemula.laravel.cloud/register",
+      "http": 200
+    },
+    {
+      "url": "https://filsafat-pemula.laravel.cloud/login",
+      "http": 200
+    }
+  ],
+  "publicly_visible": "352 open-ended case units described as Premium content; public pages present orientation, manual activation, and empty enrollment/sign-in forms",
+  "not_observed_in_public_pages": [
+    "unit text",
+    "argument editor",
+    "model answer",
+    "practice feedback",
+    "authenticated Free account"
+  ],
+  "qa_account_created": false,
+  "service_mutations": false,
+  "method": "Chromium over HTTPS; separate clean desktop and mobile profiles",
+  "alternatives": {
+    "FIL-S03": "BLOCKED: case questions require active access",
+    "FIL-S05": "BLOCKED: response feedback requires active access",
+    "FIL-S04": "ALTERNATIVE: public four-step onboarding card, not the actual argument editor",
+    "FIL-S06": "ALTERNATIVE: public activation conditions, not an authenticated unit browser",
+    "FIL-S07": "ALTERNATIVE: blank Free registration, not a signed-in account",
+    "FIL-S08": "ALTERNATIVE: blank mobile sign-in, not a practice dialogue",
+    "FIL-V02": "ALTERNATIVE: public Premium activation tour, not an actual case-answer submission"
+  }
+}

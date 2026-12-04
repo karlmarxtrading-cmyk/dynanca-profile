@@ -1,0 +1,64 @@
+{
+  "timestamp_utc": "2026-12-04T12:21:12.999049+00:00",
+  "method": "Atomic directory symlink exchange in an isolated temporary HTTP fixture using PREVIEW.py.",
+  "stages": [
+    {
+      "stage": "release",
+      "routes": [
+        {
+          "path": "/",
+          "HTTP": 200,
+          "cards": 6,
+          "sha256": "a64d80273b45640295a1a3268fe2b939d2de73927f3d90fc4e3460c88314fa9b",
+          "stylesheet_http": 200
+        },
+        {
+          "path": "/en/",
+          "HTTP": 200,
+          "cards": 6,
+          "sha256": "035ff6f35bfcd49f2684eff5cc8bfc6f91c872a638654556374b776d482f3caf",
+          "stylesheet_http": 200
+        }
+      ]
+    },
+    {
+      "stage": "original",
+      "routes": [
+        {
+          "path": "/",
+          "HTTP": 200,
+          "cards": 3,
+          "sha256": "992d58452bc517c131602868f3341d581edd4b71cce020ac2f7bdcc3c8774eae",
+          "stylesheet_http": 200
+        },
+        {
+          "path": "/en/",
+          "HTTP": 200,
+          "cards": 3,
+          "sha256": "c1fedb47a870b47309ebf51978081f7000ef18542d58aa426199bb9de829106f",
+          "stylesheet_http": 200
+        }
+      ]
+    },
+    {
+      "stage": "restored_release",
+      "routes": [
+        {
+          "path": "/",
+          "HTTP": 200,
+          "cards": 6,
+          "sha256": "a64d80273b45640295a1a3268fe2b939d2de73927f3d90fc4e3460c88314fa9b",
+          "stylesheet_http": 200
+        },
+        {
+          "path": "/en/",
+          "HTTP": 200,
+          "cards": 6,
+          "sha256": "035ff6f35bfcd49f2684eff5cc8bfc6f91c872a638654556374b776d482f3caf",
+          "stylesheet_http": 200
+        }
+      ]
+    }
+  ],
+  "host_deployment_performed": false
+}

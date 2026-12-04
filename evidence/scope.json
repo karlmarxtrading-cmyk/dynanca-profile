@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-04",
+  "deliverable": "Satu ZIP offline siap diunggah",
+  "owner_instruction": "buat dalam 1 file.zip saja. deploy urusan saya",
+  "verified_in": "Cloud Browser pada HTTP pratinjau, Chromium lokal, dan navigasi HTTPS langsung ke keenam CTA",
+  "profile_public_url": null,
+  "deployment_id": null,
+  "remote_commit": null,
+  "deployment_performed": false,
+  "paid_resources_created": false,
+  "product_server_changes": false,
+  "rollback": "atomic local HTTP rehearsal only"
+}

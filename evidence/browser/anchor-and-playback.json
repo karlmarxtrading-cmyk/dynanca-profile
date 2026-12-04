@@ -1,0 +1,114 @@
+{
+  "id": {
+    "successful_anchor_clicks": [
+      {
+        "label": "Produk",
+        "target": "#products"
+      },
+      {
+        "label": "Galeri",
+        "target": "#gallery"
+      },
+      {
+        "label": "Tentang",
+        "target": "#about"
+      },
+      {
+        "label": "Prinsip",
+        "target": "#principles"
+      },
+      {
+        "label": "Filosofi",
+        "target": "#philosophy"
+      },
+      {
+        "label": "Kontak",
+        "target": "#contact"
+      },
+      {
+        "label": "Matematika",
+        "target": "#gallery-math"
+      },
+      {
+        "label": "Python",
+        "target": "#gallery-python"
+      },
+      {
+        "label": "BUKAN FILSUF",
+        "target": "#gallery-philosophy"
+      },
+      {
+        "label": "PaperForma",
+        "target": "#gallery-paper"
+      },
+      {
+        "label": "Novel Helper",
+        "target": "#gallery-novel"
+      },
+      {
+        "label": "Prediksi Soal PTN 2027",
+        "target": "#gallery-ptn"
+      }
+    ],
+    "first_video_paused_when_second_played": true,
+    "simultaneous_video_count": 1,
+    "route": "/",
+    "http_origin": "portable local preview"
+  },
+  "en": {
+    "successful_anchor_clicks": [
+      {
+        "label": "Products",
+        "target": "#products"
+      },
+      {
+        "label": "Gallery",
+        "target": "#gallery"
+      },
+      {
+        "label": "About",
+        "target": "#about"
+      },
+      {
+        "label": "Principles",
+        "target": "#principles"
+      },
+      {
+        "label": "Philosophy",
+        "target": "#philosophy"
+      },
+      {
+        "label": "Contact",
+        "target": "#contact"
+      },
+      {
+        "label": "Mathematics",
+        "target": "#gallery-math"
+      },
+      {
+        "label": "Python",
+        "target": "#gallery-python"
+      },
+      {
+        "label": "BUKAN FILSUF",
+        "target": "#gallery-philosophy"
+      },
+      {
+        "label": "PaperForma",
+        "target": "#gallery-paper"
+      },
+      {
+        "label": "Novel Helper",
+        "target": "#gallery-novel"
+      },
+      {
+        "label": "PTN 2027 Practice & Predictions",
+        "target": "#gallery-ptn"
+      }
+    ],
+    "first_video_paused_when_second_played": true,
+    "simultaneous_video_count": 1,
+    "route": "/en/",
+    "http_origin": "portable local preview"
+  }
+}

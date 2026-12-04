@@ -1,0 +1,1224 @@
+{
+  "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+  "managed_preview_requested": "http://127.0.0.1:4173/baseline/",
+  "managed_preview_reachable_from_executor": false,
+  "baseline_sha256": "992d58452bc517c131602868f3341d581edd4b71cce020ac2f7bdcc3c8774eae",
+  "views": [
+    {
+      "cls": 0,
+      "lcp": 88,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 16664,
+          "encoded": 16364,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 71.19999999925494,
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "light",
+      "source": "http://dynanca-profile-baseline.test/",
+      "capture_time_utc": "2026-12-04T12:08:53+00:00",
+      "home_image": "baseline-1440-id-light-home.jpg",
+      "products_image": "baseline-1440-id-light-products.jpg",
+      "response_content": {
+        "index.html": {
+          "payload_bytes": 16364,
+          "sha256": "992d58452bc517c131602868f3341d581edd4b71cce020ac2f7bdcc3c8774eae"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 171260,
+      "cold_resource_bytes": 173360,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    },
+    {
+      "cls": 0,
+      "lcp": 60,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 16664,
+          "encoded": 16364,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 44.19999999925494,
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "dark",
+      "source": "http://dynanca-profile-baseline.test/",
+      "capture_time_utc": "2026-12-04T12:08:54+00:00",
+      "home_image": "baseline-1440-id-dark-home.jpg",
+      "products_image": "baseline-1440-id-dark-products.jpg",
+      "response_content": {
+        "index.html": {
+          "payload_bytes": 16364,
+          "sha256": "992d58452bc517c131602868f3341d581edd4b71cce020ac2f7bdcc3c8774eae"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 171260,
+      "cold_resource_bytes": 173360,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    },
+    {
+      "cls": 0,
+      "lcp": 64,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 16366,
+          "encoded": 16066,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 47.899999998509884,
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "light",
+      "source": "http://dynanca-profile-baseline.test/en/",
+      "capture_time_utc": "2026-12-04T12:08:56+00:00",
+      "home_image": "baseline-1440-en-light-home.jpg",
+      "products_image": "baseline-1440-en-light-products.jpg",
+      "response_content": {
+        "en/index.html": {
+          "payload_bytes": 16066,
+          "sha256": "c1fedb47a870b47309ebf51978081f7000ef18542d58aa426199bb9de829106f"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 170962,
+      "cold_resource_bytes": 173062,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    },
+    {
+      "cls": 0,
+      "lcp": 52,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 16366,
+          "encoded": 16066,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 39.5,
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "dark",
+      "source": "http://dynanca-profile-baseline.test/en/",
+      "capture_time_utc": "2026-12-04T12:08:57+00:00",
+      "home_image": "baseline-1440-en-dark-home.jpg",
+      "products_image": "baseline-1440-en-dark-products.jpg",
+      "response_content": {
+        "en/index.html": {
+          "payload_bytes": 16066,
+          "sha256": "c1fedb47a870b47309ebf51978081f7000ef18542d58aa426199bb9de829106f"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 170962,
+      "cold_resource_bytes": 173062,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    },
+    {
+      "cls": 0,
+      "lcp": 76,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 16664,
+          "encoded": 16364,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 59.30000000074506,
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "source": "http://dynanca-profile-baseline.test/",
+      "capture_time_utc": "2026-12-04T12:08:59+00:00",
+      "home_image": "baseline-390-id-light-home.jpg",
+      "products_image": "baseline-390-id-light-products.jpg",
+      "response_content": {
+        "index.html": {
+          "payload_bytes": 16364,
+          "sha256": "992d58452bc517c131602868f3341d581edd4b71cce020ac2f7bdcc3c8774eae"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 171260,
+      "cold_resource_bytes": 173360,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    },
+    {
+      "cls": 0,
+      "lcp": 48,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 16664,
+          "encoded": 16364,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 36.600000001490116,
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "source": "http://dynanca-profile-baseline.test/",
+      "capture_time_utc": "2026-12-04T12:09:01+00:00",
+      "home_image": "baseline-390-id-dark-home.jpg",
+      "products_image": "baseline-390-id-dark-products.jpg",
+      "response_content": {
+        "index.html": {
+          "payload_bytes": 16364,
+          "sha256": "992d58452bc517c131602868f3341d581edd4b71cce020ac2f7bdcc3c8774eae"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 171260,
+      "cold_resource_bytes": 173360,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    },
+    {
+      "cls": 0,
+      "lcp": 68,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 16366,
+          "encoded": 16066,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 59,
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "source": "http://dynanca-profile-baseline.test/en/",
+      "capture_time_utc": "2026-12-04T12:09:02+00:00",
+      "home_image": "baseline-390-en-light-home.jpg",
+      "products_image": "baseline-390-en-light-products.jpg",
+      "response_content": {
+        "en/index.html": {
+          "payload_bytes": 16066,
+          "sha256": "c1fedb47a870b47309ebf51978081f7000ef18542d58aa426199bb9de829106f"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 170962,
+      "cold_resource_bytes": 173062,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    },
+    {
+      "cls": 0,
+      "lcp": 44,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "overflow": false,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 590,
+          "encoded": 290,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 15581,
+          "encoded": 15281,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 2878,
+          "encoded": 2578,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 16366,
+          "encoded": 16066,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 37.399999998509884,
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "source": "http://dynanca-profile-baseline.test/en/",
+      "capture_time_utc": "2026-12-04T12:09:03+00:00",
+      "home_image": "baseline-390-en-dark-home.jpg",
+      "products_image": "baseline-390-en-dark-products.jpg",
+      "response_content": {
+        "en/index.html": {
+          "payload_bytes": 16066,
+          "sha256": "c1fedb47a870b47309ebf51978081f7000ef18542d58aa426199bb9de829106f"
+        },
+        "assets/theme-init.1603812fbc35.js": {
+          "payload_bytes": 290,
+          "sha256": "1603812fbc35229949e33d401a7a2d55758f2bf3505dc989926da2800ffbb100"
+        },
+        "assets/plusjakartasans.823ff05dcde4.woff2": {
+          "payload_bytes": 60428,
+          "sha256": "823ff05dcde459b95d478a112b7006edc8d95e370c8b76530b6961ec9b1112f4"
+        },
+        "assets/atkinsonhyperlegiblenext.685c67aef07e.woff2": {
+          "payload_bytes": 48196,
+          "sha256": "685c67aef07e664b15140a68ee7e6aa077ea0e8de22580fb355336b00a5743bf"
+        },
+        "assets/styles.ea779917d426.css": {
+          "payload_bytes": 15281,
+          "sha256": "ea779917d426046018a47732211c0c7afb7b506f323d13d30f3d6bd78d7ab04e"
+        },
+        "assets/app.c52e88d08297.js": {
+          "payload_bytes": 2578,
+          "sha256": "c52e88d082979044910ed8624c4bd5abf3461826982ba7f970f164d3ff2f219d"
+        },
+        "assets/dynanca-logo.ae964ed20791.jpg": {
+          "payload_bytes": 28123,
+          "sha256": "ae964ed207916a715dfe031dd0ee565b3ef966717b61459f3dfc0bb6158b05be"
+        }
+      },
+      "total_response_payload_bytes": 170962,
+      "cold_resource_bytes": 173062,
+      "scope": "Playwright route.fulfill from exact original files. No http server or simulated network latency. Transfer_bytes are known delivered body bytes. Timing reflects rendering on this host.",
+      "browser": "156.0.8078.79",
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "dist_sha256": "6eeef4750fa8dd20894a45be0bda26b3bcf41d1caaffdf552806e787df7fd7d2",
+  "routes": [
+    {
+      "route": "/baseline/",
+      "status_identity": 200,
+      "status_gzip": 200,
+      "gzip_encoding": "gzip",
+      "vary": "Accept-Encoding",
+      "identity_bytes": 16364,
+      "gzip_bytes": 4502,
+      "matches": true
+    },
+    {
+      "route": "/",
+      "status_identity": 200,
+      "status_gzip": 200,
+      "gzip_encoding": "gzip",
+      "vary": "Accept-Encoding",
+      "identity_bytes": 87864,
+      "gzip_bytes": 15107,
+      "matches": true
+    },
+    {
+      "route": "/baseline/en/",
+      "status_identity": 200,
+      "status_gzip": 200,
+      "gzip_encoding": "gzip",
+      "vary": "Accept-Encoding",
+      "identity_bytes": 16066,
+      "gzip_bytes": 4460,
+      "matches": true
+    },
+    {
+      "route": "/en/",
+      "status_identity": 200,
+      "status_gzip": 200,
+      "gzip_encoding": "gzip",
+      "vary": "Accept-Encoding",
+      "identity_bytes": 87463,
+      "gzip_bytes": 15046,
+      "matches": true
+    }
+  ]
+}

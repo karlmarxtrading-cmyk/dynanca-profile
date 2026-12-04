@@ -1,0 +1,7 @@
+{
+  "rules_passed": 22,
+  "incomplete": [
+    "color-contrast"
+  ],
+  "violations": []
+}

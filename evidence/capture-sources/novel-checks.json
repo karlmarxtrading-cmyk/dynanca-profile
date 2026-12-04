@@ -1,0 +1,44 @@
+{
+  "product": "Novel Helper",
+  "authentic_urls": [
+    "https://novel-helper.dinanti.workers.dev/",
+    "https://novel.laravel.cloud/"
+  ],
+  "browser": "Chromium",
+  "artifacts_verified": 13,
+  "unique_sha256": 13,
+  "source": "Original fictional manuscript Peta Cahaya in a fresh anonymous context; no accounts and no writes to product servers.",
+  "mobile_search": "Original public editor with Nara grouped by chapter",
+  "backup_capture": "Real export downloaded from the application and checked as valid ZIP.",
+  "backup_members": [
+    "manifest.json",
+    "manuscript.md",
+    "notes.json",
+    "workspace.json",
+    "revisions/index.json",
+    "revisions/0001.md"
+  ],
+  "clips": [
+    {
+      "id": "NOV-V01",
+      "width": 1440,
+      "height": 900,
+      "duration": 15.722222,
+      "sha256": "f5ea3805d56a11709170260dc072570142335078422a829bac19cbbc9ceceedf"
+    },
+    {
+      "id": "NOV-V02",
+      "width": 1440,
+      "height": 900,
+      "duration": 21.055556,
+      "sha256": "d9c30bd45a104196a107b0383bb60bf9979f0836ff237b3d690545e29ad1cd40"
+    },
+    {
+      "id": "NOV-V03",
+      "width": 390,
+      "height": 844,
+      "duration": 14.666667,
+      "sha256": "b9fbd35fb052766c36c0816b8ab97b415c27e9fd29450fe8c15adbaa5b735260"
+    }
+  ]
+}

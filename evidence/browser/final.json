@@ -1,0 +1,4496 @@
+{
+  "browser": "156.0.8078.79",
+  "input_sha256": {
+    "index.html": "a64d80273b45640295a1a3268fe2b939d2de73927f3d90fc4e3460c88314fa9b",
+    "en/index.html": "035ff6f35bfcd49f2684eff5cc8bfc6f91c872a638654556374b776d482f3caf",
+    "_headers": "1e8b346fc4f19edcf4a6bef4a5606e3e3eaac819fa7a7ac0d150528b7eb74879"
+  },
+  "files_stable_during_run": true,
+  "fixture": "Genuine Chromium HTTP integration against packaged Cloudflare Pages rules and files on a private isolated loopback port. Baseline and revision sampled with the same server, cold browser contexts and native ResourceTiming; no commercial-network speed claim. 200% reflow uses 720 CSS pixels in a 1440-device-pixel desktop viewport.",
+  "before": [
+    {
+      "cls": 0,
+      "lcp": 148,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 4802,
+          "encoded": 4502,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 113.39999999850988,
+      "width": 1440,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:51+00:00",
+      "total_encoded_payload": 146378,
+      "initial_transfer_bytes": 148478,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    },
+    {
+      "cls": 0,
+      "lcp": 124,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 4802,
+          "encoded": 4502,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 83.19999999925494,
+      "width": 1440,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:52+00:00",
+      "total_encoded_payload": 146378,
+      "initial_transfer_bytes": 148478,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    },
+    {
+      "cls": 0,
+      "lcp": 100,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 4760,
+          "encoded": 4460,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 62.19999999925494,
+      "width": 1440,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:53+00:00",
+      "total_encoded_payload": 146336,
+      "initial_transfer_bytes": 148436,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    },
+    {
+      "cls": 0,
+      "lcp": 104,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 48,
+          "line_height": "56.64px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 34,
+          "line_height": "42.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 24,
+          "line_height": "31.2px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 4760,
+          "encoded": 4460,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 65.30000000074506,
+      "width": 1440,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:53+00:00",
+      "total_encoded_payload": 146336,
+      "initial_transfer_bytes": 148436,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    },
+    {
+      "cls": 0,
+      "lcp": 76,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 4802,
+          "encoded": 4502,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 55.19999999925494,
+      "width": 390,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:54+00:00",
+      "total_encoded_payload": 146378,
+      "initial_transfer_bytes": 148478,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    },
+    {
+      "cls": 0,
+      "lcp": 60,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 4802,
+          "encoded": 4502,
+          "decoded": 16364
+        }
+      ],
+      "navigation_ms": 49.600000001490116,
+      "width": 390,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:55+00:00",
+      "total_encoded_payload": 146378,
+      "initial_transfer_bytes": 148478,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    },
+    {
+      "cls": 0,
+      "lcp": 80,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 4760,
+          "encoded": 4460,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 61,
+      "width": 390,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:56+00:00",
+      "total_encoded_payload": 146336,
+      "initial_transfer_bytes": 148436,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    },
+    {
+      "cls": 0,
+      "lcp": 68,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 34,
+          "line_height": "40.12px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 28,
+          "line_height": "35px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 22,
+          "line_height": "28.6px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 18,
+          "line_height": "29.7px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 17,
+          "line_height": "24.65px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 4760,
+          "encoded": 4460,
+          "decoded": 16066
+        }
+      ],
+      "navigation_ms": 55.600000001490116,
+      "width": 390,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:56+00:00",
+      "total_encoded_payload": 146336,
+      "initial_transfer_bytes": 148436,
+      "initial_video_requests": [],
+      "stage": "baseline",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "cls": 0.0029673782578875174,
+      "lcp": 124,
+      "largest": "hero-title",
+      "clsEntries": 1,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 64.8,
+          "line_height": "71.28px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 44.64,
+          "line_height": "51.336px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 25.92,
+          "line_height": "33.696px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 101.19999999925494,
+      "width": 1440,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:17:57+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-1440-id-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 108,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 64.8,
+          "line_height": "71.28px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 44.64,
+          "line_height": "51.336px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 25.92,
+          "line_height": "33.696px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 76.5,
+      "width": 1440,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:00+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-1440-id-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 96,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 64.8,
+          "line_height": "71.28px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 44.64,
+          "line_height": "51.336px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 25.92,
+          "line_height": "33.696px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 81.60000000149012,
+      "width": 1440,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:01+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-1440-en-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 80,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 1440,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 64.8,
+          "line_height": "71.28px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 44.64,
+          "line_height": "51.336px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 25.92,
+          "line_height": "33.696px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 61.80000000074506,
+      "width": 1440,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:03+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-1440-en-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 116,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 92.40000000223517,
+      "width": 390,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:05+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-390-id-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 76,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 66.80000000074506,
+      "width": 390,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:07+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-390-id-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 68,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 54.5,
+      "width": 390,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:08+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-390-en-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 76,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 390,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 63,
+      "width": 390,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:10+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-390-en-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 60,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 320,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 48.899999998509884,
+      "width": 320,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:12+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-320-id-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 56,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 320,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 48,
+      "width": 320,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:13+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-320-id-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": [],
+      "reduced_motion": {
+        "enabled": true,
+        "scroll": "auto",
+        "transitions": []
+      },
+      "initial_focused": {
+        "tag": "A",
+        "target": "#main",
+        "style": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "cls": 0,
+      "lcp": 116,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 320,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 73.40000000223517,
+      "width": 320,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:13+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-320-en-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 108,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 320,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 74.39999999850988,
+      "width": 320,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:14+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-320-en-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": [],
+      "reduced_motion": {
+        "enabled": true,
+        "scroll": "auto",
+        "transitions": []
+      },
+      "initial_focused": {
+        "tag": "A",
+        "target": "#main",
+        "style": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "cls": 0,
+      "lcp": 68,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 768,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 53.69999999925494,
+      "width": 768,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:15+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-768-id-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 72,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 768,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 59.099999997764826,
+      "width": 768,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:16+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-768-id-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 108,
+      "largest": "P",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 768,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 84.30000000074506,
+      "width": 768,
+      "theme": "light",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:17+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-768-en-light-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 68,
+      "largest": "P",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(21, 29, 36)",
+      "viewportCss": 768,
+      "devicePixelRatio": 1,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(237, 241, 243)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(156, 204, 237)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 54.69999999925494,
+      "width": 768,
+      "theme": "dark",
+      "physical_zoom_reflow": false,
+      "captured": "2026-12-04T12:18:17+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-768-en-dark-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 124,
+      "largest": "hero-title",
+      "clsEntries": 0,
+      "lang": "id",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 720,
+      "devicePixelRatio": 2,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/",
+          "size": 15407,
+          "encoded": 15107,
+          "decoded": 87864
+        }
+      ],
+      "navigation_ms": 95.19999999925494,
+      "width": 720,
+      "theme": "light",
+      "physical_zoom_reflow": true,
+      "captured": "2026-12-04T12:18:18+00:00",
+      "total_encoded_payload": 160215,
+      "initial_transfer_bytes": 162915,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-720-id-light-200pc-reflow-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Produk",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Galeri",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "Tentang",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Prinsip",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Filosofi",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Kontak",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    },
+    {
+      "cls": 0,
+      "lcp": 108,
+      "largest": "P",
+      "clsEntries": 0,
+      "lang": "en",
+      "background": "rgb(247, 245, 240)",
+      "viewportCss": 720,
+      "devicePixelRatio": 2,
+      "overflow": 0,
+      "fonts": [
+        {
+          "family": "Plus Jakarta Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "Atkinson Hyperlegible Next",
+          "status": "loaded"
+        }
+      ],
+      "typography": {
+        "body": {
+          "size": 18.4,
+          "line_height": "30.36px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h1": {
+          "size": 38,
+          "line_height": "41.8px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "700",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h2": {
+          "size": 30,
+          "line_height": "34.5px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "h3": {
+          "size": 23.2,
+          "line_height": "30.16px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "description": {
+          "size": 19,
+          "line_height": "31.35px",
+          "font": "\"Atkinson Hyperlegible Next\", Arial, Helvetica, sans-serif",
+          "weight": "400",
+          "fg": "rgb(25, 36, 44)"
+        },
+        "cta": {
+          "size": 18,
+          "line_height": "26.1px",
+          "font": "\"Plus Jakarta Sans\", Arial, Helvetica, sans-serif",
+          "weight": "600",
+          "fg": "rgb(35, 95, 135)"
+        }
+      },
+      "timing": [
+        {
+          "url": "/assets/theme-init.1603812fbc35.js",
+          "size": 497,
+          "encoded": 197,
+          "decoded": 290
+        },
+        {
+          "url": "/assets/plusjakartasans.823ff05dcde4.woff2",
+          "size": 60728,
+          "encoded": 60428,
+          "decoded": 60428
+        },
+        {
+          "url": "/assets/styles.ea779917d426.css",
+          "size": 4261,
+          "encoded": 3961,
+          "decoded": 15281
+        },
+        {
+          "url": "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+          "size": 48496,
+          "encoded": 48196,
+          "decoded": 48196
+        },
+        {
+          "url": "/assets/gallery-c3762a2a8955.css",
+          "size": 2145,
+          "encoded": 1845,
+          "decoded": 6230
+        },
+        {
+          "url": "/assets/app.c52e88d08297.js",
+          "size": 1271,
+          "encoded": 971,
+          "decoded": 2578
+        },
+        {
+          "url": "/assets/gallery-82f02b4ba7d3.js",
+          "size": 1687,
+          "encoded": 1387,
+          "decoded": 3668
+        },
+        {
+          "url": "/assets/dynanca-logo.ae964ed20791.jpg",
+          "size": 28423,
+          "encoded": 28123,
+          "decoded": 28123
+        },
+        {
+          "url": "/en/",
+          "size": 15346,
+          "encoded": 15046,
+          "decoded": 87463
+        }
+      ],
+      "navigation_ms": 76.5,
+      "width": 720,
+      "theme": "light",
+      "physical_zoom_reflow": true,
+      "captured": "2026-12-04T12:18:19+00:00",
+      "total_encoded_payload": 160154,
+      "initial_transfer_bytes": 162854,
+      "initial_video_requests": [],
+      "stage": "final",
+      "initial_requests": [
+        "/en/",
+        "/assets/theme-init.1603812fbc35.js",
+        "/assets/plusjakartasans.823ff05dcde4.woff2",
+        "/assets/atkinsonhyperlegiblenext.685c67aef07e.woff2",
+        "/assets/styles.ea779917d426.css",
+        "/assets/app.c52e88d08297.js",
+        "/assets/gallery-c3762a2a8955.css",
+        "/assets/gallery-82f02b4ba7d3.js",
+        "/assets/dynanca-logo.ae964ed20791.jpg"
+      ],
+      "home_screenshot": "after-720-en-light-200pc-reflow-home.jpg",
+      "product_count": 6,
+      "story_count": 6,
+      "menu_links": [
+        {
+          "t": "Products",
+          "hash": "#products",
+          "exists": true
+        },
+        {
+          "t": "Gallery",
+          "hash": "#gallery",
+          "exists": true
+        },
+        {
+          "t": "About",
+          "hash": "#about",
+          "exists": true
+        },
+        {
+          "t": "Principles",
+          "hash": "#principles",
+          "exists": true
+        },
+        {
+          "t": "Philosophy",
+          "hash": "#philosophy",
+          "exists": true
+        },
+        {
+          "t": "Contact",
+          "hash": "#contact",
+          "exists": true
+        }
+      ],
+      "role_assets": {
+        "empty_or_missing_alt": [
+          ""
+        ],
+        "videos": 0,
+        "video_controls": true,
+        "iframes": 0
+      },
+      "after_scroll_overflow": 0,
+      "errors": [],
+      "bad_responses": []
+    }
+  ],
+  "interactions": {
+    "1440-id-light": {
+      "results": {
+        "theme_persistence": true,
+        "keyboard_dialog": {
+          "opens_on_enter": true,
+          "image_ready": true,
+          "focus_return": true,
+          "screenshot": "opened-1440-id.jpg"
+        },
+        "expand_gallery": {
+          "extra_media": 8
+        },
+        "copy_three_bank_accounts": [
+          "8705485387",
+          "06-0323-0820265-00",
+          "553-088-7962"
+        ],
+        "language_section_preserved": "/en/#products"
+      },
+      "failures": {}
+    },
+    "390-en-dark": {
+      "results": {
+        "theme_persistence": true,
+        "keyboard_dialog": {
+          "opens_on_enter": true,
+          "image_ready": true,
+          "focus_return": true,
+          "screenshot": "opened-390-en.jpg"
+        },
+        "expand_gallery": {
+          "extra_media": 8
+        },
+        "mobile_navigation": {
+          "navigate": true,
+          "closed_after_selection": true
+        },
+        "copy_three_bank_accounts": [
+          "8705485387",
+          "06-0323-0820265-00",
+          "553-088-7962"
+        ],
+        "language_section_preserved": "/#products"
+      },
+      "failures": {}
+    }
+  },
+  "axe": {
+    "1440-id-light": {
+      "rules_passed": 29,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    "1440-en-dark": {
+      "rules_passed": 29,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    "390-id-light": {
+      "rules_passed": 28,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    "390-en-dark": {
+      "rules_passed": 28,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    }
+  }
+}

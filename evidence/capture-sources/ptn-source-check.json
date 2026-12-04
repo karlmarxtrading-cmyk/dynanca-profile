@@ -1,0 +1,9 @@
+{
+  "cta": "https://sukses-ptn.laravel.cloud/",
+  "cta_result": "HTTP 200 after redirect to /login; no account used",
+  "reference": "https://ptn-9co.pages.dev/",
+  "non_readonly_requests": [],
+  "client_storage": "isolated temporary browser context",
+  "timer_observed": true,
+  "source_note": "All published substantive media are taken from the matching public practice reference. The login wall was not used as a marketing image."
+}

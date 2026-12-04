@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-04",
+  "routes": [
+    "/",
+    "/en/"
+  ],
+  "matching_element_ids": 69,
+  "stories_per_language": 6,
+  "photo_captions_each_language": 58,
+  "video_captions_each_language": 18,
+  "vtt_files": 36,
+  "all_captions_translated": true
+}

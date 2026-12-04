@@ -1,0 +1,258 @@
+{
+  "scope": "isolated HTTP fixture for final distributable with supplied header rules",
+  "checks": [
+    {
+      "lang": "id",
+      "nojs": true,
+      "product_cards": 6,
+      "stories": 6,
+      "image_count": 58,
+      "video_count": 18,
+      "missing_alt": 0,
+      "all_video_controls": true,
+      "first_photo_decoded": true,
+      "disclosure_opened": true,
+      "native_link_opens_image": true
+    },
+    {
+      "lang": "id",
+      "not_found": 404,
+      "document_lang": "id",
+      "language_controls": [
+        {
+          "display": "ID",
+          "accessible": "ID — Bahasa Indonesia"
+        },
+        {
+          "display": "EN",
+          "accessible": "EN — English"
+        }
+      ],
+      "all_names_include_label": true,
+      "sha256": "08a303d24e9f54e421a15f70a623bd96cc9bd1a5789836ef99487c67da8f8719",
+      "axe_violations": [],
+      "axe_error": null
+    },
+    {
+      "lang": "en",
+      "nojs": true,
+      "product_cards": 6,
+      "stories": 6,
+      "image_count": 58,
+      "video_count": 18,
+      "missing_alt": 0,
+      "all_video_controls": true,
+      "first_photo_decoded": true,
+      "disclosure_opened": true,
+      "native_link_opens_image": true
+    },
+    {
+      "lang": "en",
+      "not_found": 404,
+      "document_lang": "en",
+      "language_controls": [
+        {
+          "display": "ID",
+          "accessible": "ID — Bahasa Indonesia"
+        },
+        {
+          "display": "EN",
+          "accessible": "EN — English"
+        }
+      ],
+      "all_names_include_label": true,
+      "sha256": "9960dc569ffb2405746b5841677887ed725e989d3bc193f1de75957033bcb666",
+      "axe_violations": [],
+      "axe_error": null
+    },
+    {
+      "js": true,
+      "activated_visible_frames": 76,
+      "images": 58,
+      "videos": 18,
+      "every_video_has_id_en_controls_and_poster": true,
+      "clips": [
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-mat-v01",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-mat-v02",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-mat-v03",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-py-v01",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-py-v02",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-py-v03",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-fil-v01",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-fil-v02",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-fil-v03",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-pf-v01",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-pf-v02",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-pf-v03",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-nov-v01",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-nov-v02",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-nov-v03",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-ptn-v01",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-ptn-v02",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        },
+        {
+          "controls": true,
+          "preload": "none",
+          "poster": true,
+          "id": "clip-ptn-v03",
+          "tracks": [
+            "id",
+            "en"
+          ]
+        }
+      ]
+    }
+  ]
+}
