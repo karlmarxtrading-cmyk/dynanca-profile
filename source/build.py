@@ -65,7 +65,7 @@ for lang in ('id','en'):
     for card in page.find_class('product-card'):
         link=card.find_class('product-action')[0].find('a')
         if en: link.set('aria-label',link.text.strip()+' — '+card.find('div/h3').text_content())
-    page.find_class('product-fact')[0].text=pick('200 soal pada topik Algebra di katalog publik','200 questions in the public Algebra topic')
+    page.find_class('product-fact')[0].text=pick('27.040 soal akun premium - 200 soal akun free','27,040 questions for Premium accounts - 200 questions for Free accounts')
     # Preserve the identity, sequence and destination of the original cards.
     grid=page.find_class('product-grid')[0]; copies=[
       (pick('Dokumen','Documents'),pick('PaperForma · AI ke HTML/PDF','PaperForma · AI to HTML/PDF'),pick('Ubah tulisan dan hasil kerja AI menjadi dokumen HTML atau PDF yang siap ditinjau.','Turn AI-generated writing into HTML or PDF documents ready to review.'),'PF-S02'),
